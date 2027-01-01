@@ -1,4 +1,4 @@
-![Eduardo Dias, Data Science and Information Systems](assets/banner.svg)
+![Eduardo Dias, Data Science and Information Systems](assets/header.svg)
 
 **Data Scientist at [CITEVE](https://www.citeve.pt)** and MSc student in Information Systems Engineering and Management at the University of Minho, Portugal.
 
