@@ -1,6 +1,6 @@
-![Eduardo Dias, from threads to data](assets/banner.svg)
+![Eduardo Dias, Data Science and Information Systems](assets/banner.svg)
 
-**Junior Data Scientist at [CITEVE](https://www.citeve.pt)**, working on data products for the textile industry, and MSc student in Information Systems Engineering and Management at the University of Minho, Portugal.
+**Data Scientist at [CITEVE](https://www.citeve.pt)** and MSc student in Information Systems Engineering and Management at the University of Minho, Portugal.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=flat-square)](https://www.linkedin.com/in/eduardomfdias/)
 ![Location](https://img.shields.io/badge/Based_in-Portugal-12233B?style=flat-square)
